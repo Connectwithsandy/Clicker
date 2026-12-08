@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoAccept</string>
+
+    <string name="accessibility_service_description">
+        AutoAccept watches the screen for buttons labeled "Accept" and taps them automatically.
+        It ignores Reject, Decline, Cancel, Deny, and Ignore buttons. You can configure keywords,
+        allowed apps, and cooldown in the AutoAccept app.
+    </string>
+
+    <string name="notification_channel_name">AutoAccept status</string>
+    <string name="notification_channel_description">Shows when AutoAccept is actively watching for Accept buttons.</string>
+    <string name="notification_title">AutoAccept is active</string>
+    <string name="notification_text">Watching for Accept buttons.</string>
+</resources>

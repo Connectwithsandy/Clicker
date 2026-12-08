@@ -1,0 +1,34 @@
+﻿<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoAccept Test</title>
+  <style>
+    body { font-family: sans-serif; padding: 24px; }
+    button { font-size: 24px; padding: 16px 24px; margin: 10px 0; display: block; width: 100%; }
+    #status { font-size: 20px; margin-top: 20px; padding: 12px; background: #f2f2f2; }
+    .note { color: #444; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h2>AutoAccept Test Page</h2>
+  <p class="note">Open this page on your phone with AutoAccept enabled. The "Accept" button should be clicked automatically. Reject/Decline/Cancel must NOT be clicked.</p>
+
+  <button id="acceptBtn" onclick="accepted()">Accept</button>
+  <button onclick="setStatus('Reject clicked (BAD if auto-clicked)')">Reject</button>
+  <button onclick="setStatus('Decline clicked (BAD if auto-clicked)')">Decline</button>
+  <button onclick="setStatus('Cancel clicked (BAD if auto-clicked)')">Cancel</button>
+
+  <p id="status">No button clicked yet.</p>
+
+  <script>
+    function setStatus(text) { document.getElementById('status').innerText = text; }
+    function accepted() {
+      setStatus('Accept clicked at ' + new Date().toLocaleTimeString());
+      // Toggle label so you can observe cooldown/repeated detection.
+      const b = document.getElementById('acceptBtn');
+      b.innerText = (b.innerText === 'Accept') ? 'Accepted' : 'Accept';
+    }
+  </script>
+</body>
+</html>

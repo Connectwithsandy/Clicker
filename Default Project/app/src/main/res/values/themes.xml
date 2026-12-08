@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme used by the Activity. Compose applies Material3 on top. -->
+    <style name="Theme.AutoAccept" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
